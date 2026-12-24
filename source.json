@@ -1,0 +1,24 @@
+{
+  "name": "Casette",
+  "identifier": "com.casette.source",
+  "subtitle": "Family IPTV player",
+  "apps": [
+    {
+      "name": "Casette",
+      "bundleIdentifier": "com.casette.app",
+      "developerName": "Cassette",
+      "subtitle": "Live TV, films and sport",
+      "localizedDescription": "Private IPTV player for the family provider.",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-24",
+          "localizedDescription": "See the release notes.",
+          "downloadURL": "https://github.com/tcicco94/Cassette-releases/releases/download/ios-v0.1.0/Casette-0.1.0.ipa",
+          "size": 813036,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
+}
